@@ -1,4 +1,4 @@
-## Guide for One Click Installation on Local Machine
+## Local Installation Guide
 
 
 These are the instructions for installing Autolab together with Tango by using [Docker](https://www.docker.com). It is the simplest and fastest way to set up the whole autolab project and play it around on your local machine. You can also check [Guide for One Click installation on Server] if you want a real-world deployment for use.
