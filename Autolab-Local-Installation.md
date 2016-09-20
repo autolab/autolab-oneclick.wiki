@@ -1,10 +1,10 @@
 ## Local Installation Guide
 
 
-These are the instructions for installing Autolab together with Tango by using [Docker](https://www.docker.com). It is the simplest and fastest way to set up the whole autolab project and play it around on your local machine. You can also check [Guide for One Click installation on Server] if you want a real-world deployment for use.
+These are the instructions for installing Autolab together with Tango by using [Docker](https://www.docker.com). It is the simplest and fastest way to set up the whole autolab project and experiment with it on an Ubuntu machine. You can also check [Guide for One Click installation on Server] if you want a real-world deployment for use.
 
 
-#### 0.Overview
+### Overview
 The only 3 steps you will go through:
 
 * Prepare a ubuntu VM
@@ -12,10 +12,10 @@ The only 3 steps you will go through:
 * one command Install
 
 
-#### 1.Prepare a Ubuntu VM
-These installation instructions are for Ubuntu. If you're on other operating system, we recommand you to set up a Ubuntu virtual machine first with [Virtual Box](http://www.ubuntu.com/download/alternative-downloads).
+### 1. Prepare an Ubuntu VM
+These installation instructions are for Ubuntu. If you're on other operating system, we recommend you set up an Ubuntu virtual machine first with [Virtual Box](http://www.ubuntu.com/download/alternative-downloads).
 
-About the System Configuration(系统配置)
+About the System Configuration:
 
 * [Ubuntu 14.04( or higher) 64bit](https://www.virtualbox.org/wiki/Downloads)
 * 2GB memory + 20GB disk
@@ -25,7 +25,7 @@ To set up, [Install Ubuntu on Virtualbox](http://www.wikihow.com/Install-Ubuntu-
 
 ##### Optional:
 
-For better experience, we also recommand you to "insert guest addtional CD image" for your virtual machine to enable full screen. 
+For better experience, we also recommend you to "insert guest additional CD image" for your virtual machine to enable full screen. 
 (If you installed Ubuntu 16+, you can skip this)
 
 ```
@@ -41,30 +41,28 @@ Settings > Advanced > Shared Clipboard > Bidrectional
 You need to restart your virtual machine to validate these optional changes.
 
 
-#### 2.Download the Installation Package
+### 2. Download the Installation Package
 
 Ensure your **network** inside virtual box is connected and open **terminal**:
 
-##### 1) It is required to install Autolab on root
+Root is required to install Autolab
+
 ```
 $ sudo -i
 ```
 
-##### 2) Grab installation package
+Clone repo
 
 ```
-$ git clone https://github.com/autolab/autolab-oneclick.git
+$ git clone https://github.com/autolab/autolab-oneclick.git; cd autolab-oneclick
 ```
 
-#### 3. One Command Install
-##### 1) Entering autolab-project directory and start installation
+### 3. Installation
+Run the following in the autolab-oneclick folder
 ```
-$ cd autolab-oneclick
 $ ./install -l
 ```
-
-##### 2) Wait about xx minutes until you see ``Autolab Installation Finished``
-To make sure the docker containers are running
+This will take a few minutes. Wait until you see ``Autolab Installation Finished`` to make sure the docker containers are running
 
 ```
 $ docker ps
