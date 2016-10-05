@@ -1,7 +1,7 @@
 ## Local Installation Guide
 
 
-These are the instructions for installing Autolab together with Tango by using [Docker](https://www.docker.com). It is the simplest and fastest way to set up the whole autolab project and experiment with it on an Ubuntu machine. You can also check [Guide for One Click installation on Server] if you want a real-world deployment for use.
+These are the instructions for installing Autolab together with Tango by using [Docker](https://www.docker.com). It is the simplest and fastest way to set up the whole Autolab project and experiment with it on an Ubuntu machine. You can also check [Guide for One Click installation on Server](https://github.com/autolab/autolab-oneclick/wiki/Autolab-Server-Installation) if you want a real-world deployment for use.
 
 
 ### Overview
@@ -9,7 +9,7 @@ The only 3 steps you will go through:
 
 * Prepare a ubuntu VM
 * Download the installation package
-* one command Install
+* One command Install
 
 
 ### 1. Prepare an Ubuntu VM
@@ -84,7 +84,7 @@ email: admin@foo.bar
 password: adminfoobar
 ```
 
-Have fun!
+Have Fun!
 
 #### Addition
 
@@ -96,7 +96,7 @@ $ docker-compose run --rm -e RAILS_ENV=production web rake autolab:depopulate
 ```
 
 
-To experience creating assesments and autograding them, check [Guide for test]!
+To experience creating assessments and autograding them, check [Guide for test]!
 
 
 
